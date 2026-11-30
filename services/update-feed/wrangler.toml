@@ -3,6 +3,7 @@
 # Worker proxies GitHub with the TVALARM_GITHUB_TOKEN secret (or GITHUB_TOKEN), the shared
 # Contents-read key the other Peak feeds use. Deploy: `npm run deploy` here.
 name = "tv-morning-alarm-updates"
+account_id = "e9e3cffccd5bac23fd6bd3272054ed9f" # UPeak Cloudflare account. Pinned: never deploy elsewhere (dev-standards docs/guides/cloudflare-accounts.md)
 main = "src/index.js"
 compatibility_date = "2026-11-01"
 workers_dev = true
